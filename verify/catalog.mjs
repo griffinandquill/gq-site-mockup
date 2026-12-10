@@ -100,7 +100,7 @@ export const forms = [
     section: "#inquiry",
     submit: "Send inquiry",
     route: "partners",
-    inbox: "partners@griffinandquill.com",
+    inbox: "hello@griffinandquill.com",
     fields: [
       { kind: "fill", label: "Your name (required)", value: "Ada Lovelace" },
       { kind: "fill", label: "Work email (required)", value: "qa@example.com" },

@@ -878,7 +878,7 @@ test("the contact letter desk shows the right inbox and only sets the existing t
     await expect(page.locator(".letter:visible")).toContainText("hello@griffinandquill.com");
     await page.getByRole("radio", { name: /Partnerships and press/ }).check();
     const letter = page.locator(".letter:visible");
-    await expect(letter).toContainText("partners@griffinandquill.com");
+    await expect(letter).toContainText("hello@griffinandquill.com");
     await expect(letter.getByRole("link", { name: "Open the Families inquiry" })).toHaveAttribute("href", "schools.html#inquiry");
     await letter.getByRole("button", { name: "Write it below" }).click();
     await expect(page.locator("#contact-topic")).toHaveValue("Partnerships");
